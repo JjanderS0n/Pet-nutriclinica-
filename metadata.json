@@ -1,0 +1,8 @@
+{
+  "name": "Pet Nutriaves",
+  "description": "Sistema de gestão veterinária com banco de dados SQL para cadastro de pets, tutores, histórico de vacinação, alertas automáticos, controle financeiro, estoque de medicamentos e relatórios mensais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
